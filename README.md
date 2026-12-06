@@ -1,8 +1,6 @@
 <div align="center">
 
-# 🎮 PLAYER ONE: PAVAN Y N
-
-`CLASS: DevOps Engineer` · `REALM: Bengaluru` · `XP: ~1.7 years` · `STATUS: open to new quests`
+<img src="./assets/neofetch.svg" width="100%" alt="pavan@devops neofetch: DevOps Engineer at TatvaOps, 3 self-hosted Linux servers, Coolify, GitHub Actions, Prometheus and Grafana, Google Cloud and AWS, OCI DevOps Professional, open to DevOps roles" />
 
 **Mission:** keep deployments boring, uptime high and the cloud bill low.
 
