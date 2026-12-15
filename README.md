@@ -1,62 +1,108 @@
 <div align="center">
 
-<img src="./assets/neofetch.svg" width="100%" alt="pavan@devops neofetch card: DevOps Engineer at TatvaOps, 3 self-hosted Linux servers, Coolify, GitHub Actions, Prometheus and Grafana, Google Cloud and AWS, OCI DevOps Professional, open to DevOps roles" />
-
 # Pavan Y N
 
-**DevOps Engineer** | Bengaluru, India
+**DevOps Engineer and Agentic AI Developer** | Bengaluru, India<br/>
+Open to DevOps and AI engineering roles
 
-I build and run the platform that ships software: self-hosted Linux servers, CI/CD pipelines, monitoring, security hardening and backups.<br/>
-My goal is simple: boring deployments, high uptime and a low cloud bill.
+I build self-managed deployment platforms, and LLM agents that answer from real data with tool access, retrieval and evaluation suites.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-edugeek.in%2Fpavanyn-07080C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edugeek.in/pavanyn)
+[![Resume](https://img.shields.io/badge/Resume-PDF-24292F?style=for-the-badge&logo=readthedocs&logoColor=white)](https://edugeek.in/pavanyn/pavan-y-n-resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavanyn/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavan.yn2002@gmail.com)
-[![Blog](https://img.shields.io/badge/Blog-edugeek.in-24292F?style=for-the-badge&logo=hashnode&logoColor=white)](https://www.edugeek.in/)
 
 </div>
 
 ---
 
-## Experience highlights
+## At a glance
 
-**EROEI Tech (TatvaOps)**, DevOps Engineer, May 2026 to present
+| | |
+|---|---|
+| **17** | production services migrated to self-managed servers |
+| **~$285/month** | of hosting replaced |
+| **47** | health endpoints monitored |
+| **28** | golden questions run against the AI agent on every change |
+| **291/291** | API operations documented correctly by docugen on immich |
+| **25** | repositories with SonarQube scans and daily backups |
 
-| Area | What I did | Outcome |
-|---|---|---|
-| Platform migration | Moved every backend from AWS EC2 and Render to three self-managed Rocky Linux servers running Coolify | 17 production services on one platform |
-| CI/CD | Built a shared GitHub Actions pipeline with images in Google Artifact Registry, configuration from Secret Manager and a SonarQube quality gate | Every application ships the same way |
-| Observability | Set up Prometheus, Loki, Grafana, Alertmanager and Grafana Alloy | 6 dashboards, 12 alert rules, 47 health checks |
-| Security | Key-only SSH, firewalld, fail2ban, auditd and automatic security updates | 3 hardened servers |
-| Backups | Daily MongoDB dumps, GitHub repository snapshots and an off-server copy | 30-day retention with emailed reports |
-| Cost | Removed two unused AWS NAT gateways, consolidated Supabase projects and avoided paid Vercel seats | Lower monthly cloud spend |
-| Documentation | Wrote a 33-page operations and handover guide | Faster onboarding for the next engineer |
+## How my deployments ship
 
-**Earlier:** Verifone (Application Support Engineer) and Tietoevry (Intern)
+```mermaid
+flowchart LR
+  A["Code push"] --> B["GitHub Actions<br/>Docker build"]
+  B --> C["SonarQube<br/>quality gate"]
+  C --> D["Artifact Registry<br/>and Secret Manager"]
+  D --> E["Coolify deploy<br/>Traefik and HTTPS"]
+  E --> F["Prometheus, Loki<br/>and Grafana"]
+```
 
-## Tech stack
+## Platform and DevOps
 
-**Platforms and containers**<br/>
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+- **Platform migration:** moved backends from AWS EC2 and Render to three self-managed Rocky Linux servers running Coolify.
+- **Shared CI/CD pipeline:** one GitHub Actions deploy and rollback workflow for every app, with keyless cloud login, Artifact Registry, Secret Manager, a SonarQube gate, per-branch deploys and manual production releases. Terraform manages Google Cloud.
+- **Monitoring and alerting:** Prometheus, Loki, Grafana, Alertmanager and Grafana Alloy, with alerts routed to app owners. 6 dashboards, 12 alert rules, 47 health checks.
+- **Server hardening:** key-only SSH on a non-default port, firewall, intrusion banning, auditing, and HTTPS through Traefik and Let's Encrypt.
+- **Backups:** daily MongoDB and GitHub repository backups with 30-day retention, an off-server mirror and tested restores.
+- **Cost cuts:** moved 20+ services off AWS and Render, removed two unused NAT gateways, consolidated into one Supabase project and avoided paid Vercel seats.
 
-**CI/CD and automation**<br/>
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+## AI engineering
 
-**Observability**<br/>
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F2CC0C?style=for-the-badge&logo=grafana&logoColor=black)
+- **AI procurement desk assistant** (in progress): a read-only LangGraph agent for construction procurement users, with source citations and 28 golden-question tests in pytest covering answers, refusals, prompt injection and cross-business leaks.
+- **MCP tools, RAG and grounding:** seven MCP tools over the platform API, RAG over user guides in pgvector, and unit conversions through an RDF/SPARQL graph. Totals are computed in code and checked against tool results.
+- **Construction procurement platform:** a procure-to-pay marketplace on Fastify, Next.js, PostgreSQL and SQS, with an AI gateway of 13 Claude features.
+- **[docugen](https://github.com/pavanyn2002/docugen)** (open-source CLI): documents codebases in seven languages, rejects claims without source-line citations and ships an MCP server. 291/291 immich operations, 292/292 mealie endpoints and 488/488 mealie columns documented correctly.
+- **EduGeek content pipeline:** scheduled Claude agents on 20 GitHub Actions workflows draft cited, schema-checked posts for LinkedIn and Instagram.
 
-**Cloud**<br/>
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+## Open source contributions
 
-## Projects
+| Project | Contribution |
+|---|---|
+| [Grafana Alloy](https://github.com/grafana/alloy) | [`import.git` fetches from the configured repository after it changes and prunes stale branches](https://github.com/grafana/alloy/pull/7957) |
+| [Prometheus node_exporter](https://github.com/prometheus/node_exporter) | [Fix duplicate filesystem metrics when a path is bind-mounted onto itself](https://github.com/prometheus/node_exporter/pull/3951) |
+| [Velero](https://github.com/velero-io/velero) | [Add a `velero_build_info` metric](https://github.com/velero-io/velero/pull/10973) |
+| [Semgrep](https://github.com/semgrep/semgrep) | [Explain the nonzero exit status when `--error` is set](https://github.com/semgrep/semgrep/pull/12149) |
+| [xarray](https://github.com/pydata/xarray) | [Remove pydap's deprecated `output_grid` argument](https://github.com/pydata/xarray/pull/12033) · [Raise when only a MultiIndex dimension coordinate is updated](https://github.com/pydata/xarray/pull/12032) |
 
-- **[docugen](https://github.com/pavanyn2002/docugen)**: open-source CLI that writes documentation from code and traces every line back to its source
-- **Kubernetes home lab**: kubeadm cluster with one control plane and two workers, built from scratch (in progress)
-- **[edugeek.in](https://www.edugeek.in/)**: blog where I write about DevOps
+[Current status of these pull requests](https://github.com/search?q=is%3Apr+author%3Apavanyn2002+-user%3Apavanyn2002+created%3A%3E%3D2026-12-01&type=pullrequests)
 
-## Certifications
+## Experience
 
-- Oracle Cloud Infrastructure Certified DevOps Professional (1Z0-1109-25)
-- Certified Kubernetes Administrator (CKA): in preparation, exam planned for January 2027
+**EROEI Tech (TatvaOps), Bengaluru**, DevOps Engineer, May 2026 to present (intern, then contract from November 2026)<br/>
+Server migration, CI/CD, monitoring with 47 uptime checks, a 33-page operations guide, and AI editorial tools.
+
+**Career break**, Jul 2025 to Apr 2026<br/>
+Self-study in cloud and DevOps, and the OCI DevOps Professional certification.
+
+**Verifone, Bengaluru**, Application Support Engineer, Jun 2024 to Jun 2025<br/>
+ELK alert monitoring on an EMEA on-call rotation, Oracle ERP procurement and supply-chain work, and SIT/UAT testing with release sign-off.
+
+**Tietoevry, Bengaluru**, Software Engineering Intern, Aug to Nov 2023<br/>
+A proof-of-concept web app with .NET and JavaScript.
+
+## Toolbox
+
+| Area | Tools |
+|---|---|
+| AI and LLMs | LangGraph, MCP, RAG, pgvector, Claude API, Groq, RDF/SPARQL |
+| Languages and testing | Python, TypeScript, Node.js, Fastify, Next.js, Pytest, Vitest |
+| Containers | Docker, Coolify, Traefik, Kubernetes and Helm (learning in a home lab) |
+| CI/CD | GitHub Actions, SonarQube, Git, Bash, Terraform |
+| Cloud | Google Cloud, AWS, Cloudflare, Vercel |
+| Observability | Prometheus, Grafana, Loki, ELK |
+| Data | PostgreSQL, MongoDB, Supabase, Redis, RabbitMQ |
+
+## Writing
+
+- **Coolify for Startups** (December 2026), on [DEV](https://dev.to/pavan_yn) and [Medium](https://medium.com/@pavannagu22)
+- More on [edugeek.in](https://www.edugeek.in/): LLM tool calling, idempotency keys, Kubernetes probes and GPT model migration
+
+## Certification and education
+
+- Oracle Cloud Infrastructure Certified DevOps Professional (2025)
+- Next: Certified Kubernetes Administrator, exam planned for January 2027, with a three-node kubeadm home lab on Vagrant and VirtualBox
+- B.E. in Information Science and Engineering, Visvesvaraya Technological University (SJB Institute of Technology, Bengaluru), 2024
 
 ## Contributions
 
