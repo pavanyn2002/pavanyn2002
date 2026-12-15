@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Pavan 👋
+# Pavan Y N
 
 <a href="https://edugeek.in/pavanyn"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=DevOps+Engineer+%C2%B7+Agentic+AI+Developer;I+run+self-managed+platforms+that+ship+every+app;I+build+LLM+agents+that+answer+from+real+data;Preparing+for+the+CKA+(January+2027)" alt="DevOps Engineer and Agentic AI Developer" /></a>
 
@@ -15,12 +15,12 @@
 
 ---
 
-## 🔎 In 20 seconds
+## At a glance
 
 <table>
 <tr>
-<th width="50%">🚀 Platform and DevOps</th>
-<th width="50%">🤖 AI engineering</th>
+<th width="50%">Platform and DevOps</th>
+<th width="50%">AI engineering</th>
 </tr>
 <tr valign="top">
 <td>
@@ -40,7 +40,7 @@
 </tr>
 </table>
 
-## ⭐ Featured work
+## Featured work
 
 <table>
 <tr valign="top">
@@ -77,7 +77,7 @@ Scheduled Claude agents on 20 GitHub Actions workflows draft cited, schema-check
 </tr>
 </table>
 
-## ⚙️ How my deployments ship
+## How my deployments ship
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ flowchart LR
   E --> F["Prometheus, Loki<br/>and Grafana"]
 ```
 
-## 🧩 Open source
+## Open source
 
 | Project | Pull request | Status |
 |---|---|---|
@@ -100,7 +100,7 @@ flowchart LR
 
 [Live status of all my pull requests](https://github.com/search?q=is%3Apr+author%3Apavanyn2002+-user%3Apavanyn2002+created%3A%3E%3D2026-12-01&type=pullrequests)
 
-## 🛠️ Stack
+## Stack
 
 **AI:** ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector_RAG-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
@@ -110,7 +110,7 @@ flowchart LR
 
 **Code and data:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 📂 More detail
+## More detail
 
 <details>
 <summary><b>Platform and DevOps work</b></summary>
@@ -162,7 +162,7 @@ A proof-of-concept web app with .NET and JavaScript.
 
 </details>
 
-## 📈 Contributions
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavanyn2002/pavanyn2002/output/github-snake-dark.svg" />
