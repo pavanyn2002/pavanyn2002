@@ -96,7 +96,7 @@ flowchart LR
 | [Prometheus node_exporter](https://github.com/prometheus/node_exporter) | [Drop mounts hidden by a later mount at the same path](https://github.com/prometheus/node_exporter/pull/3951) | In review |
 | [Velero](https://github.com/velero-io/velero) | [Add a `velero_build_info` metric](https://github.com/velero-io/velero/pull/10973) | Approved by a maintainer |
 | [Semgrep](https://github.com/semgrep/semgrep) | [Explain the nonzero exit status when `--error` is set](https://github.com/semgrep/semgrep/pull/12149) | In review |
-| [xarray](https://github.com/pydata/xarray) | [Remove pydap's deprecated `output_grid` argument](https://github.com/pydata/xarray/pull/12033) | Approved, planned for merge |
+| [xarray](https://github.com/pydata/xarray) | [Remove pydap's deprecated `output_grid` argument](https://github.com/pydata/xarray/pull/12033) | Merged |
 | [xarray](https://github.com/pydata/xarray) | [Raise when only a MultiIndex dimension coordinate is updated](https://github.com/pydata/xarray/pull/12032) | In review |
 
 [Live status of all my pull requests](https://github.com/search?q=is%3Apr+author%3Apavanyn2002+-user%3Apavanyn2002+created%3A%3E%3D2026-12-01&type=pullrequests)
